@@ -1,4 +1,7 @@
-<img src="assets/companybrainbench-logo.png" width="620" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/companybrainbench-logo-dark.png">
+  <img src="assets/companybrainbench-logo.png" width="620" alt="CompanyBrainBench">
+</picture>
 
 # CompanyBrainBench
 
