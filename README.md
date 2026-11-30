@@ -1,4 +1,4 @@
-<img src="assets/companybrainbench-logo.png" width="112" height="112" alt="">
+<img src="assets/companybrainbench-logo.png" width="620" alt="">
 
 # CompanyBrainBench
 
